@@ -1,0 +1,35 @@
+# ==================== Operating System ====================
+
+## macOS Finder folder metadata (https://en.wikipedia.org/wiki/.DS_Store)
+.DS_Store
+
+
+# ==================== Generated Files ====================
+
+## Production build output
+build
+
+## Dependencies installed by pnpm
+## (https://docs.npmjs.com/about-packages-and-modules, https://pnpm.io/symlinked-node-modules-structure)
+node_modules/
+
+## TypeScript (https://www.typescriptlang.org/tsconfig/#tsBuildInfoFile)
+*.tsbuildinfo
+
+## Logs
+*.log
+.pnpm-debug.log*
+
+
+# ==================== Development Environment ====================
+
+## Environment variables
+.env
+.env.*
+!.env.example
+
+## ESLint cache (https://eslint.org/docs/latest/use/command-line-interface#caching)
+.eslintcache
+
+## IDE settings
+.vscode/

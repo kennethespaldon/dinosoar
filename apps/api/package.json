@@ -1,0 +1,28 @@
+{
+  "name": "@dinosoar/api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx --env-file-if-exists=.env --watch ./src/index.ts",
+    "build": "rm -rf dist && tsc",
+    "start": "node ./dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@tsconfig/node26": "^26.0.2",
+    "@types/express": "^5.0.6",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "eslint-config-prettier": "catalog:",
+    "globals": "^17.14.0",
+    "tsx": "^4.23.15",
+    "typescript": "catalog:",
+    "typescript-eslint": "^8.74.0"
+  }
+}

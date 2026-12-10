@@ -1,0 +1,14 @@
+{
+  "$schema": "https://www.schemastore.org/prettierrc.json",
+  "experimentalTernaries": true,
+  "experimentalOperatorPosition": "start",
+  "semi": true,
+  "singleQuote": false,
+  "plugins": ["prettier-plugin-tailwindcss"],
+  "overrides": [
+    {
+      "files": "apps/web/**",
+      "options": { "tailwindStylesheet": "./apps/web/app/globals.css" }
+    }
+  ]
+}

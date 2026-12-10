@@ -1,0 +1,4 @@
+# ==================== Generated Files ====================
+
+## Compiled JS and source maps from tsc (https://www.typescriptlang.org/tsconfig/#outDir)
+dist/
