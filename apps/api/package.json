@@ -3,14 +3,18 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "tsx --env-file-if-exists=.env --watch ./src/index.ts",
+    "dev": "tsx --conditions=development --env-file-if-exists=.env --watch ./src/index.ts",
     "build": "rm -rf dist && tsc",
     "start": "node ./dist/index.js",
     "typecheck": "tsc --noEmit",
     "lint": "eslint ."
   },
   "imports": {
-    "#/*": "./src/*"
+    "#/*": {
+      "types": "./src/*",
+      "development": "./src/*",
+      "default": "./dist/*"
+    }
   },
   "type": "module",
   "dependencies": {
