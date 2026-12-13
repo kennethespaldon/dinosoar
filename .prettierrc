@@ -8,7 +8,7 @@
   "overrides": [
     {
       "files": "apps/web/**",
-      "options": { "tailwindStylesheet": "./apps/web/app/globals.css" }
+      "options": { "tailwindStylesheet": "./apps/web/src/app/globals.css" }
     }
   ]
 }
