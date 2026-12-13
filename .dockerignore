@@ -1,0 +1,25 @@
+# Documentation
+README.md
+**/AGENTS.md
+
+# Docker
+**/Dockerfile
+compose.yaml
+.dockerignore
+
+# Dependencies
+**/node_modules
+
+# Build output
+**/dist
+**/.next
+**/*.tsbuildinfo
+
+# Prettier
+.prettierignore
+.prettierrc
+
+# pnpm, Environment, and Git
+**/.pnpm-debug.log*
+**/.env*
+.git
